@@ -1,0 +1,113 @@
+/* التنسيقات العامة */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", "Roboto", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* الهيدر والقائمة العلوية */
+header {
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 20px;
+}
+
+nav {
+  background-color: #334155;
+  padding: 12px 20px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: inline-block;
+  margin-right: 16px;
+  min-width: 120px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #e2e8f0;
+}
+
+/* المحتوى الرئيسي */
+main {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-size: 18px;
+  padding: 24px;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+h1 {
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  color: #0f172a;
+  margin-top: 0;
+}
+
+h2, h3 {
+  color: #1e293b;
+}
+
+p {
+  line-height: 1.7;
+  color: #1e293b;
+}
+
+/* تنسيق الصور لتكون متجاوبة ومرتبة */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 12px 0;
+}
+
+/* الفوتر */
+footer {
+  background-color: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px 20px;
+  margin-top: 30px;
+}
+
+footer p {
+  color: #f1f5f9;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* دعم الوضع الليلي في حال وجود كلاس dark-mode */
+body.dark-mode {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+body.dark-mode main {
+  background-color: #1e293b;
+  color: #f1f5f9;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p {
+  color: #f1f5f9;
+}
